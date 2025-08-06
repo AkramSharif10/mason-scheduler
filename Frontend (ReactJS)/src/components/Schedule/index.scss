@@ -1,0 +1,35 @@
+// Styles for the Schedule Page
+// You can add specific styles for your schedule view here
+// Mason Colors
+$gmu-gold: #FFC72C;
+
+.schedule-page {
+    .text-zone {
+        // Keeps the text zone to the left
+        position: absolute;
+        left: 10%;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 45%; // Give it a bit more space
+    }
+
+    .calendar-placeholder {
+        position: absolute;
+        right: 10%;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 40%;
+        height: 60%;
+        border: 2px dashed $gmu-gold;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        p {
+            color: $gmu-gold;
+            opacity: 0.6;
+            font-style: italic;
+        }
+    }
+}

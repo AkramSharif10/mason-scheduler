@@ -1,0 +1,7 @@
+com/mcgill/examscheduler/integration/HistoricExamControllerIntegrationTests.class
+com/mcgill/examscheduler/repository/HistoricExamTests.class
+com/mcgill/examscheduler/repository/ExamTests.class
+com/mcgill/examscheduler/service/HistoricExamServiceTests.class
+com/mcgill/examscheduler/service/ExamServiceTests.class
+com/mcgill/examscheduler/McGillExamSchedulerApplicationTests.class
+com/mcgill/examscheduler/integration/ExamControllerIntegrationTests.class

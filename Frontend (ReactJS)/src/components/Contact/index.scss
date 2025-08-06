@@ -1,0 +1,99 @@
+// Mason Colors
+$gmu-gold: #FFC72C;
+$gmu-green: #004F34;
+
+// This new block will lower the header ONLY on the contact page
+.contact-page h1 {
+  margin-top: 50px; 
+}
+
+.contact-form {
+  width: 100%;
+  margin-top: 20px;
+
+  ul {
+    padding: 0;
+    margin: 0;
+    li {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+      margin-bottom: 10px;
+    }
+    li.half {
+      width: 49%;
+      margin-left: 2%;
+      float: left;
+      clear: none;
+      &:first-child {
+        margin-left: 0;
+      }
+    }
+  }
+
+  input[type='text'],
+  input[type='email'] {
+    width: 100%;
+    border: 0;
+    background: $gmu-green; // Use Mason Green
+    height: 50px;
+    font-size: 16px;
+    color: #fff;
+    padding: 0 20px;
+    box-sizing: border-box;
+    border: 1px solid $gmu-gold;
+    border-radius: 4px;
+  }
+
+  textarea {
+    width: 100%;
+    border: 0;
+    background: $gmu-green; // Use Mason Green
+    height: 50px;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px;
+    box-sizing: border-box;
+    min-height: 150px;
+    border: 1px solid $gmu-gold;
+    border-radius: 4px;
+  }
+
+  .flat-button {
+    color: $gmu-gold;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-decoration: none;
+    padding: 8px 10px;
+    border: 1px solid $gmu-gold;
+    float: right;
+    border-radius: 4px;
+    background: 0 0;
+    text-transform: uppercase;
+    text-align: center;
+    cursor: pointer;
+
+    &:hover {
+      background: $gmu-gold;
+      color: $gmu-green;
+    }
+  }
+}
+
+// Styles for the social media links
+.social-links {
+    padding-top: 50px; // Add space above the icons
+    clear: both; // Ensure it appears below the form button
+    display: flex;
+    gap: 15px; // Space between icons
+
+    a {
+        font-size: 30px; // Icon size
+        color: $gmu-gold;
+        transition: transform 0.3s;
+
+        &:hover {
+            transform: scale(1.2);
+        }
+    }
+}

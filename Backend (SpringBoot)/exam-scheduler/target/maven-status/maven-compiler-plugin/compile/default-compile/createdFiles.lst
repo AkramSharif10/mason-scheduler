@@ -1,0 +1,13 @@
+com/mcgill/examscheduler/exam/model/HistoricExam.class
+com/mcgill/examscheduler/exam/controller/HistoricExamController.class
+com/mcgill/examscheduler/CorsConfig$1.class
+com/mcgill/examscheduler/exam/service/ExamService.class
+com/mcgill/examscheduler/exam/service/HistoricExamService.class
+com/mcgill/examscheduler/exam/repo/HistoricExamRepository.class
+com/mcgill/examscheduler/exam/controller/ExamController.class
+com/mcgill/examscheduler/exam/model/ExamKey.class
+com/mcgill/examscheduler/CorsConfig.class
+com/mcgill/examscheduler/McGillExamSchedulerApplication.class
+com/mcgill/examscheduler/exam/model/Exam.class
+com/mcgill/examscheduler/exam/model/HistoricExamKey.class
+com/mcgill/examscheduler/exam/repo/ExamRepository.class

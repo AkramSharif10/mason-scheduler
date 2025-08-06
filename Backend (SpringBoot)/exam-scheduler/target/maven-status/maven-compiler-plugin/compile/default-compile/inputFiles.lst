@@ -1,0 +1,12 @@
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/model/ExamKey.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/model/HistoricExam.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/model/HistoricExamKey.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/repo/HistoricExamRepository.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/service/ExamService.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/controller/ExamController.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/controller/HistoricExamController.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/CorsConfig.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/McGillExamSchedulerApplication.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/model/Exam.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/service/HistoricExamService.java
+/Users/akramsharif/Downloads/McGill-Scheduler-main/Backend (SpringBoot)/exam-scheduler/src/main/java/com/mcgill/examscheduler/exam/repo/ExamRepository.java
